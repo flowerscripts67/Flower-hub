@@ -1,0 +1,129 @@
+### 🌸 FLOWER HUB – ULTIMATE EDITION
+
+Flower Hub is an all-in-one script hub designed for Minecraft-inspired Roblox games. It combines combat assistance, mining enhancements, defensive abilities, flight, and customization into one convenient interface.
+
+### ⚔️ 1. Ultra Kill Aura
+
+A powerful combat feature designed to provide automated combat assistance.
+
+* Configurable attack range.
+
+* Adjustable attack speed.
+
+* Automatic target detection.
+
+* Target selection options.
+
+* Combat ON/OFF toggle.
+
+* Customizable settings.
+
+### ⛏️ 2. Instant Mine
+
+A mining enhancement designed to make mining faster and easier.
+
+* Instant Mine toggle.
+
+* Faster mining.
+
+* Mining settings.
+
+* Convenient controls.
+
+### 🛡️ 3. Ultimate Godmode
+
+A defensive feature designed to provide enhanced protection.
+
+* Godmode ON/OFF toggle.
+
+* Defensive status indicator.
+
+* Protection settings.
+
+* Customizable controls.
+
+### 🍗 4. Automatic Food Consumption
+
+A special feature connected to Godmode.
+
+* Automatically consumes food when Godmode is enabled.
+
+* Checks available food.
+
+* Food consumption toggle.
+
+* Food status indicator.
+
+### 🎨 5. Flower Hub Interface
+
+A beautiful interface that brings all features together.
+
+* Flower-themed design.
+
+* Combat tab.
+
+* Mining tab.
+
+* Protection tab.
+
+* Movement tab.
+
+* Settings tab.
+
+* Smooth animations.
+
+* Individual feature toggles.
+
+### 🪽 6. Flower Fly
+
+A flight feature that allows players to fly around the map.
+
+* Fly ON/OFF toggle.
+
+* Adjustable flight speed.
+
+* Upward and downward movement.
+
+* Smooth flight controls.
+
+* Mobile-friendly controls.
+
+* Custom flight animation.
+
+### 🌸 Flower Hub – Final Vision
+
+### 🌸 FLOWER HUB
+
+### ULTIMATE EDITION
+
+MINECRAFT-STYLE ROBLOX HUB
+
+### 01
+
+Ultra Kill Aura
+
+### 02
+
+Instant Mine
+
+### 03
+
+Ultimate Godmode
+
+### 04
+
+Automatic Food Consumption
+
+### 05
+
+Custom Flower Interface
+
+### 06
+
+Flower Fly
+
+SIX FEATURES. ONE HUB. 🌸
+
+Flower Hub's goal: Bring combat, mining, protection, food management, and movement together in one customizable experience for compatible games or your own Roblox game.
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/flowerscripts67/Flower-Hub/main/flowerhub.lua"))()
